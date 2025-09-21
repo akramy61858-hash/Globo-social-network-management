@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="header">
+    <div class="logo">
+      <img src="/pic/images.jpg" style="width: 20px; height: 20px; margin-right: 3px; border-radius: 30%;">
+      <span>envato</span>market
+    </div>
+    <button class="buy-bt">Buy Now</button>
+  </div>
+  <header>
+    <div class="left">
+      <a href="#" id="loginBtn"><i class="fas fa-sign-in-alt"></i> Login</a>
+      <a href="#" id="registerBtn"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+    <div id="loginForm" class="form-box">
+      <div class="form-content">
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+        <a href="#">Forgot Password?</a>
+      </div>
+    </div>
+
+    <div id="registerForm" class="form-box">
+      <div class="form-content">
+        <input type="text" placeholder="Username">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button>Register</button>
+      </div>
+    </div>
+
+    <div class="logo-2">
+      GL<span>O</span>BO
+    </div>
+    <div class="right">
+      <div class="dropdown">
+        <button class="dropbtn"><i class="fas fa-share-alt"></i></button>
+        <div class="dropdown-content">
+          <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+          <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+          <a href="#"><i class="fab fa-telegram"></i> Telegram</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropbtn">EN <i class="fas fa-caret-down"></i></button>
+        <div class="dropdown-content">
+          <a href="#">EN - English</a>
+          <a href="#">FA - فارسی</a>
+          <a href="#">AR - العربية</a>
+        </div>
+      </div>
+      <a href="#" class="btn">+ Add Listing</a>
+    </div>
+  </header>
+
+
+  <section class="hero">
+    <h1>THE <span>RIGHT</span> PLACE FOR BUSINESS</h1>
+  </section>
+  <nav class="navbar">
+    <ul>
+      <li><a href="Home.html">HOME <i class="fa fa-caret-down"></i></a>
+        <ul class="ul-2">
+          <li><a href="#">Home-map(grid)</a></li>
+          <li><a href="#">Home-map(list)</a></li>
+          <li><a href="#">Home-slider(view-1)</a></li>
+          <li><a href="#">Home-slider(view-2)</a></li>
+        </ul>
+      </li>
+      <li><a href="#">COMPANY</a></li>
+      <li><a href="#">SAMPLE PAGE</a></li>
+      <li><a href="#">SHORTCODES</a></li>
+      <li><a href="#">BLOG</a></li>
+      <li><a href="#">PRICE LISTING</a></li>
+      <li><a href="About.html">ABOUT US</a></li>
+      <li><a href="Contact.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+  <div class="main-container">
+    <div class="sidebar">
+      <div>
+        <label>Country</label>
+        <select>
+          <option>-Select-</option>
+          <option>Option 1</option>
+          <option>Option 2</option>
+          <option>Option 3</option>
+          <option>Option 4</option>
+        </select>
+        <label>State</label>
+        <select>
+          <option>-Select-</option>
+          <option>Option 1</option>
+          <option>Option 2</option>
+          <option>Option 3</option>
+          <option>Option 4</option>
+        </select>
+        <label>ZIP Code</label>
+        <input class="zip" type="text" placeholder="Enter">
+        <div class="distance">
+          <label>Distance</label><br>
+          <div class="range-wrapper">
+            <input type="range" min="1" max="100" value="42"
+              oninput="this.nextElementSibling.value = this.value + ' km'">
+            <output>42 km</output>
+          </div>
+        </div>
+
+        <ul class="categories-list">
+          <li><a href="#">
+              <h3>ALL CATEGORIES</h3>
+              <p>Display All Sub-Categories</p>
+            </a></li>
+          <li><a href="#">
+              <h3>ADVERTISEMENT</h3>
+              <p>Agencies, Marketing</p>
+            </a></li>
+          <li><a href="#">
+              <h3>E-COMMERCE</h3>
+              <p>Boutiques, Shop</p>
+            </a></li>
+          <li><a href="#">
+              <h3>EDUCATION</h3>
+              <p>Private School, Universities</p>
+            </a></li>
+          <li><a href="#">
+              <h3>ENTERTAINMENT</h3>
+              <p>Sport, Toys, Travels</p>
+            </a></li>
+          <li><a href="#">
+              <h3>HOME & GARDEN</h3>
+              <p>Display All Sub-Categories</p>
+            </a></li>
+          <li><a href="#">
+              <h3>INDUSTRY</h3>
+              <p>Agencies, Marketing</p>
+            </a></li>
+          <li><a href="#">
+              <h3>LIBRARIES & PUBLIC</h3>
+              <p>Boutiques, Shop</p>
+            </a></li>
+          <li><a href="#">
+              <h3>REAL ESTATE</h3>
+              <p>Private School, Universities</p>
+            </a></li>
+          <li><a href="#">
+              <h3>RESTAURANTS & PUBS</h3>
+              <p>Bars, Fast Food, Restaurants</p>
+            </a></li>
+          <li><a href="#">
+              <h3>RESTAURANTS & PUBS</h3>
+              <p>Bars, Fast Food, Restaurants</p>
+            </a></li>
+          <li><a href="#">
+              <h3>RESTAURANTS & PUBS</h3>
+              <p>Bars, Fast Food, Restaurants</p>
+            </a></li>
+          <li><a href="#">
+              <h3>RESTAURANTS & PUBS</h3>
+              <p>Bars, Fast Food, Restaurants</p>
+            </a></li>
+        </ul>
+
+      </div>
+    </div>
+
+    <div class="categories">
+      <h2>GLOBO CATEGORIES</h2>
+      <div class="cat-grid">
+        <div class="cat-card"><i class="fa-solid fa-landmark"></i>Antiques</div>
+        <div class="cat-card"><i class="fa-solid fa-book"></i>Book</div>
+        <div class="cat-card"><i class="fa-solid fa-car"></i>Cars & Motorcycles</div>
+        <div class="cat-card"><i class="fa-solid fa-laptop"></i>Computers & Tablets</div>
+        <div class="cat-card"><i class="fa-solid fa-paintbrush"></i>Creative & Digital</div>
+        <div class="cat-card"><i class="fa-solid fa-person"></i>Fashion</div>
+        <div class="cat-card"><i class="fa-solid fa-bicycle"></i>Fashion</div>
+        <div class="cat-card"><i class="fa-solid fa-box"></i>Furnishing</div>
+        <div class="cat-card"><i class="fa-solid fa-landmark"></i>Antiques</div>
+        <div class="cat-card"><i class="fa-solid fa-book"></i>Book</div>
+        <div class="cat-card"><i class="fa-solid fa-car"></i>Cars & Motorcycles</div>
+        <div class="cat-card"><i class="fa-solid fa-laptop"></i>Computers & Tablets</div>
+        <div class="cat-card"><i class="fa-solid fa-paintbrush"></i>Creative & Digital</div>
+        <div class="cat-card"><i class="fa-solid fa-person"></i>Fashion</div>
+        <div class="cat-card"><i class="fa-solid fa-bicycle"></i>Fashion</div>
+        <div class="cat-card"><i class="fa-solid fa-box"></i>Furnishing</div>
+        <div class="cat-card"><i class="fa-solid fa-bicycle"></i>Fashion</div>
+        <div class="cat-card"><i class="fa-solid fa-box"></i>Furnishing</div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="featured-listing">
+    <div class="content">
+      <h2><strong>Featured</strong> Listing</h2>
+      <div class="row-clearfix">
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="/pic/los santos.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="/pic/Pic-18-Los-Angeles-Long-Beach.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="/pic/Pic-10-Santa-Monica.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="/pic/Pic-5-Griffith-Park.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="/pic/Pic-16-Venice-Beach.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="pic/00-989.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="pic/Pic-8-Getty-Iris-Getty-Center.jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+
+        <div class="listing">
+          <div class="single-product">
+            <figure>
+              <img src="pic/Hollywood_Sign_(Zuschnitt).jpg">
+              <div class="overlayy">
+                <a href="#"><i class="fa-solid fa-bookmark"></i> Bookmark</a>
+                <a href="#"><i class="fa-solid fa-book-open"></i> Read More</a>
+              </div>
+            </figure>
+            <h4><a href="#">Old Bookman</a></h4>
+            <h5>
+              <a href="#">Category</a>,
+              <a href="#">Another Category</a>
+            </h5>
+          </div>
+        </div>
+      </div>
+      <div class="discover-more">
+        <a href="#"><i class="fa-solid fa-plus-circle"></i> Discover me</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+  <header class="head">
+    <h1>CLASSIFIEDS</h1>
+    <button class="post-btn">+ Post Your Ad</button>
+    <form class="search-form">
+      <input class="search-input" type="search" name="q" placeholder="Search by keywords..." aria-label="کلمه کلیدی" />
+      <button class="search-btn" type="submit"><i class="fa fa-search"></i></button>
+    </form>
+  </header>
+
+  <div class="contain">
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-bullhorn"></i> ADVERTISING <span>(1786)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</a></span></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+        <li><a href="#">Fashion <span>(45)</span></a></li>
+        <li><a href="#">Fitness & Sport <span>(78)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3> <a href="#"><i class="fa fa-cart-shopping"></i> E-COMMERCE <span>(1987)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+        <li><a href="#">Fashion <span>(45)</span></a></li>
+        <li><a href="#">Fitness & Sport <span>(78)</span></a></li>
+        <li><a href="#">Furnishing <span>(13)</span></a></li>
+        <li><a href="#">Health & Beauty <span>(99)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-graduation-cap"></i> EDUCATION <span>(996)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+        <li><a href="#">Fashion <span>(45)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-film"></i> ENTERTAINMENT <span>(2726)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-house"></i> HOME & GARDEN <span>(754)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-cogs"></i> INDUSTRY <span>(1405)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-book"></i> LIBRARIES & PUBLIC <span>(1256)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+        <li><a href="#">Fashion <span>(45)</span></a></li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3><a href="#"><i class="fa fa-building"></i> REAL ESTATE <span>(1131)</span></a></h3>
+      <ul>
+        <li><a href="#">Antiques <span>(43)</span></a></li>
+        <li><a href="#">Books <span>(31)</span></a></li>
+        <li><a href="#">Cars & Motorcycles <span>(49)</span></a></li>
+        <li><a href="#">Computer & Tablets <span>(111)</span></a></li>
+        <li><a href="#">Creative & Digitals <span>(67)</span></a></li>
+        <li><a href="#">Fitness & Sport <span>(78)</span></a></li>
+        <li><a href="#">Furnishing <span>(13)</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+
+
+
+  <div class="register">REGISTER NOW</div>
+  <div class="register-section">
+    <div class="overlay"></div>
+    <div class="register-container">
+      <div class="register-box">
+        <h3><b>REGULAR</b> <span>MEMBER</span></h3>
+        <ul>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+        </ul>
+        <button>+ Register Now</button>
+      </div>
+      <div class="or-circle">OR</div>
+      <div class="register-box">
+        <h3><b>BUSINESS</b> <span>MEMBER</span></h3>
+        <ul>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+          <li><i class="fa fa-check"></i> Loren ipsum dolor sit amet</li>
+        </ul>
+        <button>+ Register Now</button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <h2 class="matn">OUR PARTNERS</h2>
+  <div class="slider-container">
+    <div class="slider" id="slider">
+      <div class="slide"><img src="/pic/1.jpg" alt="Company 1"></div>
+      <div class="slide"><img src="/pic/2.jpeg" alt="Company 2"></div>
+      <div class="slide"><img src="/pic/3.webp" alt="Company3"></div>
+      <div class="slide"><img src="/pic/4.jpg" alt="Company 4"></div>
+      <div class="slide"><img src="/pic/5.jpg" alt="Company 5"></div>
+      <div class="slide"><img src="/pic/6.png" alt="Company 6"></div>
+      <div class="slide"><img src="/pic/7.jpg" alt="Company 7"></div>
+      <div class="slide"><img src="/pic/8.jpg" alt="Company 8"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>ABOUT GLOBO</h3>
+        <img src="pic/images.jpg">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Proin nibh augue, suscipit a, scelerisque sed, lacinia in, mi.
+          Cras vel lorem.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>LATEST FROM BLOG</h3>
+
+        <div class="blog-item">
+          <img src="/pic/images.jpg">
+          <div>
+            <span class="date">12 SEP</span>
+            <p><a href="#">POST TITLE GOES HERE</a></p>
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+        </div>
+
+        <div class="blog-item">
+          <img class="blogg" src="/pic/images.jpg">
+          <div>
+            <span class="date">09 SEP</span>
+            <p><a href="#">POST TITLE GOES HERE</a></p>
+            <p>Lorem ipsum dolor sit amet.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="footer-col">
+        <h3>POPULAR CATEGORIES</h3>
+        <ul class="foot">
+          <hr><a href="#">
+            <li><i class="fa-solid fa-cart-shopping"></i> E-COMMERCE
+          </a></li>
+          <hr><a href="#">
+            <li><i class="fa-solid fa-film"></i> ENTERTAINMENT
+          </a></li>
+          <hr><a href="#">
+            <li><i class="fa-solid fa-industry"></i> INDUSTRY
+          </a></li>
+          <hr><a href="#">
+            <li><i class="fa-solid fa-book"></i> LIBRARIES & PUBLIC OFFICE
+          </a></li>
+          <hr><a href="#">
+            <li><i class="fa-solid fa-building"></i> REAL ESTATE
+          </a></li>
+          <hr>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h3>NEWSLETTER</h3>
+        <form>
+          <input type="email" placeholder="Email address">
+          <button type="submit">+</button>
+        </form>
+        <h3 class="h333">KEEP IN TOUCH</h3>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-google-plus-g"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>COPYRIGHT 2014 © GLOBO. ALL RIGHTS RESERVED. POWERED BY <span>UOUAPPS</span>
+      <p>
+      <ul>
+        <li><a href="/Home.html">HOME</a></li>
+        <li><a href="/About.html">ABOUT US</a></li>
+        <li><a href="#">SHORTCODES</a></li>
+        <li><a href="#">BLOG</a></li>
+        <li><a href="/Contact.html">CONTACT US</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const slider = document.getElementById("slider");
+    const slides = document.querySelectorAll(".slide");
+    const slideWidth = 180;
+    let index = 0;
+
+    setInterval(() => {
+      index++;
+      if (index > slides.length - 4) {
+        index = 0;
+      }
+      slider.style.transform = `translateX(${-slideWidth * index}px)`;
+    }, 3000);
+
+    const loginBtn = document.getElementById("loginBtn");
+    const registerBtn = document.getElementById("registerBtn");
+    const loginForm = document.getElementById("loginForm");
+    const registerForm = document.getElementById("registerForm");
+
+    loginBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+      loginForm.classList.toggle("show");
+      registerForm.classList.remove("show");
+    });
+    registerBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+      registerForm.classList.toggle("show");
+      loginForm.classList.remove("show");
+    });
+
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const homeMenu = document.querySelector(".navbar ul li");
+
+      homeMenu.addEventListener("click", function (e) {
+        e.preventDefault();
+        this.classList.toggle("active");
+      });
+    });
+  </script>
+
+
+</body>
+</html>
